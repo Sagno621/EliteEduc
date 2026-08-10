@@ -1,0 +1,6 @@
+{
+  "name": "Logiciel de Gestion Scolaire Elite Guinée",
+  "description": "Système complet de gestion pédagogique, administrative, financière et d'évaluation pour enseignants sous la tutelle du MENA-ETFP Guinée.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
